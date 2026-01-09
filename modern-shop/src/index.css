@@ -1,0 +1,11 @@
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8fafc; /* Slate-50: Very light gray for professional look */
+  color: #1e293b; /* Slate-800: Softer than pure black */
+}
